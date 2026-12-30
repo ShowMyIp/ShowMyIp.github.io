@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://showmyip.github.io/sitemap.xml
